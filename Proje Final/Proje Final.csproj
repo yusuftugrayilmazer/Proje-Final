@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{64EE7F66-86FC-48C1-8D13-67CDC24383F2}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Proje_Final</RootNamespace>
+    <AssemblyName>Proje Final</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Ana Menü.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ana Menü.Designer.cs">
+      <DependentUpon>Ana Menü.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AnaMenü.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AnaMenü.Designer.cs">
+      <DependentUpon>AnaMenü.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Bilgiler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Bilgiler.Designer.cs">
+      <DependentUpon>Bilgiler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="extra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="extra.Designer.cs">
+      <DependentUpon>extra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet10.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet10.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet11.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet11.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet12.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet12.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet13.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet13.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet14.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet14.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet6.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet6.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet7.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet7.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet8.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet8.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FinalProjeDataSet9.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>FinalProjeDataSet9.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OnayFormu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OnayFormu.Designer.cs">
+      <DependentUpon>OnayFormu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Ana Menü.resx">
+      <DependentUpon>Ana Menü.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnaMenü.resx">
+      <DependentUpon>AnaMenü.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Bilgiler.resx">
+      <DependentUpon>Bilgiler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="extra.resx">
+      <DependentUpon>extra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OnayFormu.resx">
+      <DependentUpon>OnayFormu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="FinalProjeDataSet.xsc">
+      <DependentUpon>FinalProjeDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet.xss">
+      <DependentUpon>FinalProjeDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet1.xsc">
+      <DependentUpon>FinalProjeDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet1.xss">
+      <DependentUpon>FinalProjeDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet10.xsc">
+      <DependentUpon>FinalProjeDataSet10.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet10.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet10.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet10.xss">
+      <DependentUpon>FinalProjeDataSet10.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet11.xsc">
+      <DependentUpon>FinalProjeDataSet11.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet11.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet11.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet11.xss">
+      <DependentUpon>FinalProjeDataSet11.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet12.xsc">
+      <DependentUpon>FinalProjeDataSet12.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet12.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet12.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet12.xss">
+      <DependentUpon>FinalProjeDataSet12.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet13.xsc">
+      <DependentUpon>FinalProjeDataSet13.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet13.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet13.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet13.xss">
+      <DependentUpon>FinalProjeDataSet13.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet14.xsc">
+      <DependentUpon>FinalProjeDataSet14.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet14.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet14.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet14.xss">
+      <DependentUpon>FinalProjeDataSet14.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet2.xsc">
+      <DependentUpon>FinalProjeDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet2.xss">
+      <DependentUpon>FinalProjeDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet3.xsc">
+      <DependentUpon>FinalProjeDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet3.xss">
+      <DependentUpon>FinalProjeDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet4.xsc">
+      <DependentUpon>FinalProjeDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet4.xss">
+      <DependentUpon>FinalProjeDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet5.xsc">
+      <DependentUpon>FinalProjeDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet5.xss">
+      <DependentUpon>FinalProjeDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet6.xsc">
+      <DependentUpon>FinalProjeDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet6.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet6.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet6.xss">
+      <DependentUpon>FinalProjeDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet7.xsc">
+      <DependentUpon>FinalProjeDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet7.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet7.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet7.xss">
+      <DependentUpon>FinalProjeDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet8.xsc">
+      <DependentUpon>FinalProjeDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet8.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet8.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet8.xss">
+      <DependentUpon>FinalProjeDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet9.xsc">
+      <DependentUpon>FinalProjeDataSet9.xsd</DependentUpon>
+    </None>
+    <None Include="FinalProjeDataSet9.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>FinalProjeDataSet9.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="FinalProjeDataSet9.xss">
+      <DependentUpon>FinalProjeDataSet9.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2821%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2822%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Fondo de pantalla pizza %28deja tu like%29 ayuda mucho al creador.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cooking Delicious Top View Of Pizza On A Textured Gray Background Concept Backgrounds _ JPG Free Download - Pikbest.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cooking Delicious Top View Of Pizza On A Textured Gray Background Concept Backgrounds _ JPG Free Download - Pikbest1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2823%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2823%291.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2826%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Deliziosa Pizza Sfondo Poster Immagine di sfondo per il Download Gratuito - Pngtree.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pizza.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vector Western Food Pizza Poster Background Wallpaper Image For Free Download - Pngtree.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2827%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\How To_ Clean a Wooden Cutting Board.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2828%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2829%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2830%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vegitarian &amp; Nonveg Food_.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fondo madera oscura.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2832%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2833%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2834%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2835%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pizza with ingredients seamless pattern.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2836%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2836%291.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2837%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2838%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Burger illustration yellow background.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2839%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2840%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Burger illustration yellow background1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Burger illustration yellow background2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2840%291.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2841%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2842%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Hamburguesería  La vaca pinta.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Комбо плюс.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2843%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Indulge in Creamy Vegan Cacio e Pepe Tonight.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Food cooking background with vegetab.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\рецепт макароны пармезан с куском сыра и сырых макаронных изделий и других ингредиентов _ Бесплатное фото.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Fundo Cartaz De Comida De Restaurante Papel de Parede Para Download Gratuito - Pngtree.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ingredientes para cozinhar macarrão no fundo de madeira _ Foto Grátis.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2844%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Makanan Meja Makan Mee Tarik Tangan Segar latar belakang Imej Kertas Dinding Untuk Muat Turun Percuma - Pngtree.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cartoon Hand Painted Yellow Food Background Wallpaper Image For Free Download - Pngtree.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Design Inspiration.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Duvar Kağıdı ~ Arka Plan.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2845%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %2846%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gemini-3.1-flash-image-preview %28nano-banana-2%29 [web-search]_a_Ye-Suf_logosu_olun_b.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YESUF 1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ekran görüntüsü 2026-05-21 153246.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YESUF 11.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YESUF 1%281%29.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gemini_Generated_Image_q6nhftq6nhftq6nh.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gemini_Generated_Image_q6nhftq6nhftq6nh1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ekran görüntüsü 2026-05-21 1532461.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YESUF 1%281%291.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ekran görüntüsü 2026-05-21 1532462.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\YESUF 1%281%292.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\47edbb8f-fe39-4531-a9dd-10b2082eae53.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bilgi.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ekran görüntüsü 2026-05-21 165546.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bilgi%281%29%281%29.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
